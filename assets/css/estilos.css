@@ -1,0 +1,220 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background:#f8f9fa;
+}
+
+.card{
+margin-bottom:20px;
+}
+
+header{
+background:#e9ecef;
+}
+
+main, .flex-grow-1 {
+    flex: 1 0 auto;
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+#maximo{
+    width: 100%; 
+    height: 275PX; 
+    object-fit: cover;
+}
+
+/* Estilo para el Hero (Imagen de fondo) */
+.hero-section {
+    background: url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=2000') no-repeat center center/cover;
+    height: 70vh;
+    position: relative;
+    border-radius: 50px; /* Bordes inferiores redondeados para un look moderno */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Capa oscura para que el texto resalte */
+    border-radius: 50px;
+}
+
+/* Colores suaves para los fondos de los iconos */
+.bg-warning-light { background-color: #fff3cd; }
+.bg-primary-light { background-color: #cfe2ff; }
+.bg-success-light { background-color: #d1e7dd; }
+
+/* Efecto al pasar el ratón por las tarjetas */
+.hover-up {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-up:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* Ajustes de tipografía */
+h1, h2, h3 {
+    letter-spacing: -0.5px;
+}
+
+.bg-danger-light { background-color: #fceaea; }
+.bg-primary-light { background-color: #e7f0ff; }
+.bg-warning-light { background-color: #fff9e6; }
+    .bg-primary-light { background-color: #eef5ff; }
+    .ls-1 { letter-spacing: 1px; }
+    .italic { font-style: italic; }
+    
+    /* Inputs sin borde pero con sombreado suave */
+    .form-control:focus, .form-select:focus {
+        background-color: #f8f9fa;
+        box-shadow: 0 0 0 0.25 milrem rgba(255, 193, 7, 0.2);
+        border: none;
+    }
+.bg-warning-light { background-color: #fff9e6; }
+    .bg-success-light { background-color: #e6f9f0; }
+    .bg-danger-light { background-color: #fef2f2; }
+    
+    /* Efecto de elevación */
+    .hover-up {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-up:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.08) !important;
+    }
+/* --- ESTILOS BASE Y ESTRUCTURA --- */
+:root {
+    --warning-soft: #fff9e6;
+    --primary-soft: #eef5ff;
+    --success-soft: #e6f9f0;
+    --danger-soft: #fef2f2;
+    --dark-accent: #1a1d20;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1 0 auto;
+}
+
+.ls-1 { letter-spacing: 1px; }
+
+/* --- NAVBAR AESTHETIC --- */
+.navbar-aesthetic {
+    backdrop-filter: blur(12px);
+    background-color: rgba(33, 37, 41, 0.9) !important;
+    border-bottom: 3px solid #ffc107;
+    padding: 0.8rem 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.4rem;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+    transform: translateY(-1px);
+}
+
+/* --- FOOTER AESTHETIC --- */
+.footer-aesthetic {
+    background-color: var(--dark-accent);
+    border-top: 4px solid #ffc107;
+}
+
+.footer-link {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ffc107;
+    padding-left: 5px;
+}
+
+.btn-social {
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.btn-social:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: var(--dark-accent);
+}
+
+/* --- COMPONENTES REUTILIZABLES (AESTHETIC) --- */
+.hover-up {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-up:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08) !important;
+}
+
+/* Badges Pastel */
+.bg-warning-light { background-color: var(--warning-soft); }
+.bg-primary-light { background-color: var(--primary-soft); }
+.bg-success-light { background-color: var(--success-soft); }
+.bg-danger-light  { background-color: var(--danger-soft); }
+
+.badge {
+    border: none;
+    font-weight: 700;
+}
+
+/* Inputs Aesthetic */
+.form-control, .form-select {
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.15);
+}
+
+/* Icon Shapes para el Admin */
+.icon-shape {
+    transition: all 0.3s ease;
+}
+
+.card:hover .icon-shape {
+    transform: scale(1.1) rotate(5deg);
+}
